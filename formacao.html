@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formação - JC Estética</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff9df;
+            color: #514329;
+        }
+        header {
+            background: #fff3b8;
+            padding: 15px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #a87924;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+        nav a {
+            text-decoration: none;
+            color: #514329;
+            margin-left: 20px;
+        }
+        nav a:hover { color: #a87924; }
+        section {
+            padding: 55px 8%;
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        p {
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        .card {
+            background: white;
+            border: 1px solid #eee2b8;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px #a8792410;
+            text-align: left;
+            margin-top: 20px;
+        }
+        .botao {
+            display: inline-block;
+            background: #a87924;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 25px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8edbd;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px) {
+            header { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 7px; font-size: 14px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">
+            <img src="logo.png" alt="Logo JC">
+            JC ESTÉTICA
+        </a>
+        <nav>
+            <a href="index.html#servicos">Serviços</a>
+            <a href="index.html#horarios">Horários</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1>Formação</h1>
+        <p>Conheça a profissional por trás da JC Estética.</p>
+
+        <div class="card">
+            <p>
+                A esteticista da JC Estética é formada em
+                <strong>Estética e Cosmética</strong>, com formação
+                voltada ao cuidado com a pele, o corpo e o bem-estar.
+            </p>
+            <p>
+                Essa base técnica permite oferecer massagens e tratamentos
+                com segurança, atenção às necessidades de cada pessoa
+                e foco em relaxamento e qualidade de vida.
+            </p>
+            <p>
+                O atendimento é feito a domicílio, para que você
+                tenha um momento só seu, no conforto da sua casa.
+            </p>
+        </div>
+
+        <a href="index.html#contato" class="botao">Agendar horário</a>
+    </section>
+
+    <footer>
+        © 2026 JC Estética - Todos os direitos reservados.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC Estética</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff9df;
+            color: #514329;
+        }
+
+        header {
+            background: #fff3b8;
+            padding: 15px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #a87924;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #514329;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #a87924;
+        }
+
+        .inicio {
+            text-align: center;
+            padding: 65px 20px;
+            background: #fff3b8;
+        }
+
+        .inicio img {
+            width: 180px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .inicio p {
+            max-width: 550px;
+            margin: 15px auto 25px;
+            line-height: 1.7;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #a87924;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: normal;
+        }
+
+        .servicos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #eee2b8;
+            border-radius: 15px;
+            padding: 25px;
+            width: 280px;
+            box-shadow: 0 5px 15px #a8792410;
+        }
+
+        .card h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        .preco {
+            color: #a87924;
+            font-size: 23px;
+            font-weight: bold;
+            margin-top: 18px;
+        }
+
+        .horarios {
+            max-width: 650px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .horarios p {
+            padding: 12px;
+            border-bottom: 1px solid #eee2b8;
+        }
+
+        .contato {
+            background: #fff3b8;
+        }
+
+        .contato p {
+            margin: 15px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8edbd;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo JC">
+            JC ESTÉTICA
+        </div>
+
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#horarios">Horários</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="inicio">
+        <img src="logo.png" alt="JC Estética">
+
+        <h1>Um momento só seu.</h1>
+
+        <p>
+            Cuide de você! Proporcione ao seu corpo
+            momentos de relaxamento e bem-estar
+            com nossos serviços de massagem.
+        </p>
+
+        <a href="#contato" class="botao">
+            Agendar horário
+        </a>
+    </section>
+
+    <section id="servicos">
+        <h2>Nossas massagens</h2>
+        <p>Conheça nossos tratamentos e valores.</p>
+
+        <div class="servicos">
+
+            <div class="card">
+                <h3>Massagem Relaxante</h3>
+
+                <p>
+                    Movimentos suaves que proporcionam
+                    relaxamento e ajudam a aliviar
+                    as tensões do dia a dia.
+                </p>
+
+                <div class="preco">R$ 150,00</div>
+                <small>50 minutos</small>
+            </div>
+
+            <div class="card">
+                <h3>Massagem com pedras quentes</h3>
+
+                <p>
+                    Técnica com manobras direcionadas
+                    para aliviar tensões musculares,
+                    conforme avaliação.
+                </p>
+
+                <div class="preco">R$ 180,00</div>
+                <small>50 minutos</small>
+            </div>
+
+            <div class="card">
+
+                <h3>Massagem com ventosas</h3>
+
+                <p>
+                    Técnica com manobras direcionadas
+                    para aliviar tensões musculares,
+                    conforme avaliação.
+                </p>
+
+                <div class="preco">R$ 180,00</div>
+                <small>50 minutos</small>
+
+            </div>
+
+            <div class="card">
+                <h3>Drenagem Linfática</h3>
+
+                <p>
+                    Técnica com movimentos leves
+                    e ritmados, realizada de acordo
+                    com as necessidades individuais.
+                </p>
+
+                <div class="preco">R$ 150,00</div>
+                <small>50 minutos</small>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="horarios">
+        <h2>Horários de atendimento</h2>
+
+        <div class="horarios">
+            <p><strong>Atendimento a domicilio</strong></p>
+            <p>Sábado: 07h às 18h</p>
+            <p>Domingo e feriados: 07h às 18h</p>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>Agende seu horário</h2>
+
+        <p>Entre em contato conosco!</p>
+
+        <p><strong>WhatsApp:</strong> (41)99789-0979</p>
+
+        <p><strong>Endereço:</strong> Endereço a domicilio</p>
+
+        <a
+            href="https://wa.me/5541997890979"
+            class="botao"
+            target="_blank"
+        >
+            Falar pelo WhatsApp
+        </a>
+        <br>
+        <a href="formacao.html" class="botao" style="margin-top: 14px;">
+    Formação
+</a>
+
+    </section>
+
+    <footer>
+        © 2026 JC Estética - Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
