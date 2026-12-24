@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JC Estética</title>
+    <title>Jhennifer Carvalho Estética</title>
 
     <style>
         * {
@@ -24,28 +23,13 @@
             padding: 15px 8%;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #a87924;
-            font-weight: bold;
-            letter-spacing: 2px;
-        }
-
-        .logo img {
-            width: 65px;
-            height: 65px;
-            object-fit: contain;
+            justify-content: center;
         }
 
         nav a {
             text-decoration: none;
             color: #514329;
-            margin-left: 20px;
+            margin: 0 12px;
         }
 
         nav a:hover {
@@ -62,13 +46,31 @@
             width: 180px;
         }
 
+        .inicio .marca {
+            margin-top: 18px;
+            color: #a87924;
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .inicio .marca span {
+            display: block;
+            font-size: 16px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 6px;
+            color: #514329;
+        }
+
         h1 {
             font-family: Georgia, serif;
             font-size: 42px;
             margin: 15px 0;
         }
 
-        .inicio p {
+        .inicio p:not(.marca) {
             max-width: 550px;
             margin: 15px auto 25px;
             line-height: 1.7;
@@ -157,11 +159,6 @@
         }
 
         @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
             nav a {
                 margin: 0 7px;
                 font-size: 14px;
@@ -170,6 +167,10 @@
             h1 {
                 font-size: 32px;
             }
+
+            .inicio .marca {
+                font-size: 24px;
+            }
         }
     </style>
 </head>
@@ -177,11 +178,6 @@
 <body>
 
     <header>
-        <div class="logo">
-            <img src="logo.png" alt="Logo JC">
-            JC ESTÉTICA
-        </div>
-
         <nav>
             <a href="#servicos">Serviços</a>
             <a href="#horarios">Horários</a>
@@ -190,7 +186,12 @@
     </header>
 
     <section class="inicio">
-        <img src="logo.png" alt="JC Estética">
+        <img src="logo.png" alt="Jhennifer Carvalho Estética">
+
+        <p class="marca">
+            Jhennifer Carvalho
+            <span>Estética</span>
+        </p>
 
         <h1>Um momento só seu.</h1>
 
@@ -199,10 +200,6 @@
             momentos de relaxamento e bem-estar
             com nossos serviços de massagem.
         </p>
-
-        <a href="#contato" class="botao">
-            Agendar horário
-        </a>
     </section>
 
     <section id="servicos">
@@ -238,7 +235,6 @@
             </div>
 
             <div class="card">
-
                 <h3>Massagem com ventosas</h3>
 
                 <p>
@@ -249,7 +245,6 @@
 
                 <div class="preco">R$ 180,00</div>
                 <small>50 minutos</small>
-
             </div>
 
             <div class="card">
@@ -285,7 +280,7 @@
 
         <p><strong>WhatsApp:</strong> (41)99789-0979</p>
 
-        <p><strong>Endereço:</strong> Endereço a domicilio</p>
+        <p>Atendimento a domicilio</p>
 
         <a
             href="https://wa.me/5541997890979"
@@ -296,13 +291,12 @@
         </a>
         <br>
         <a href="formacao.html" class="botao" style="margin-top: 14px;">
-    Formação
-</a>
-
+            Formação
+        </a>
     </section>
 
     <footer>
-        © 2026 JC Estética - Todos os direitos reservados.
+        © 2026 Jhennifer Carvalho Estética - Todos os direitos reservados.
     </footer>
 
 </body>
